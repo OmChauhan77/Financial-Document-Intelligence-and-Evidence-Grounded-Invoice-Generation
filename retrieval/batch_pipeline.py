@@ -46,7 +46,8 @@ def _load_queries(queries_path: str) -> List[Dict[str, Any]]:
 					"expected": item.get("answer") if isinstance(item, dict) else None,
 				}
 			)
-	return random.sample(queries, min(len(queries), 20))  # Limit to 20 queries for testing
+	# return random.sample(queries, min(len(queries), 20))  # Limit to 20 queries for testing
+	return queries[:2]
 
 
 def _load_max_tokens_per_node() -> int:

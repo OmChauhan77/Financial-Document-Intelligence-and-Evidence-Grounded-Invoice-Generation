@@ -1,4 +1,5 @@
 import os
+import sys
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 from dotenv import load_dotenv
@@ -6,8 +7,12 @@ from dotenv import load_dotenv
 from agno.agent import Agent
 from agno.models.openrouter import OpenRouter
 
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), os.pardir))
+if PROJECT_ROOT not in sys.path:
+	sys.path.insert(0, PROJECT_ROOT)
 from retrieval import get_content, get_structure
 from tracing_utils import setup_tracing, span
+
 
 
 def _load_openrouter_config() -> Tuple[str, str, str]:
@@ -50,7 +55,12 @@ def _build_agent(base_dir: Optional[str]) -> Agent:
 	instructions = [
 		"You are a vector-less RAG assistant over indexed markdown nodes.",
 		"When given multiple document IDs, call get_structure(doc_id) for each before selecting which document to use.",
-		"Then call get_content(doc_id, line_nos=[...]) with relevant line numbers from the selected document(s).",
+		"Then call get_content(doc_id, line_nos=[...]) with exact line numbers of the relevant nodes from the selected document(s).",
+		"""
+        for example, 
+            "doc_id": "fb64be2a4c3e40ceaf5da4122f166494",
+            "line_nos": "1,8,17",
+            """,
 		"Iterate if needed and answer using only retrieved content.",
 		"If content is insufficient, say so explicitly.",
 		"Include cited line numbers and document IDs in the final answer.",

@@ -39,8 +39,8 @@ def summarize_text_with_openrouter(text: str, max_words: int = 200) -> str:
 
 	endpoint = base_url.rstrip("/") + "/chat/completions"
 	prompt = (
-		"what information is contained in the following text? Summarize it in no more than "
-		f"{max_words} words.\n\n"
+		"generate a summary of the following text in less than or equal to "
+		f"{max_words} words.\nThe structure of the summary should be in two parts: 1. the topics included in the text\n2.The aspect of each topic displayed\n\n"
 		f"Text:\n{text.strip()}"
 	)
 

@@ -21,124 +21,124 @@
   ],
   "queries": [
     {
-      "category": "Citation Quality",
-      "query": "Which specific clause discusses the withholding tax and TDS certificate?",
-      "expected": "Note 3 at the end of the document",
-      "answer": "Clause **3** under the **NOTE** section in the **ANNEXURE TO SCC** (Terms of Payment) specifically discusses the withholding tax and TDS certificate.\n\nThe clause states:\n*   \"Withholding Tax at the prevailing rate shall be deducted as per the Indian Income Tax Act. TDS certificate shall be issued by the Owner.\"\n\n**Document ID:** eece9c3a51654b329461dac2ba61ef6f\n**Line Numbers:** 2359-2360"
-    },
-    {
       "category": "Negative Query Handling",
-      "query": "What is the maximum allowed wind speed during the erection of heavy lift equipment?",
+      "query": "What is the payment percentage for painting structural steel with a fourth intermediate coat?",
       "expected": null,
-      "answer": "None of the provided documents (0e4fc6c98c7a4cf1a5f88e19836346b3, eece9c3a51654b329461dac2ba61ef6f, fb64be2a4c3e40ceaf5da4122f166494) contain information regarding the maximum allowed wind speed during the erection of heavy lift equipment.\n\nThe retrieved content focuses on:\n- **Financial and administrative updates** for Bank Guarantees (Doc ID: 0e4fc6c98c7a4cf1a5f88e19836346b3).\n- **Payment terms and milestones** for various engineering works, including heavy lift equipment erection payments (split as 20% for crane mobilization and 45% for transportation/erection), but no technical safety limits for wind speed are mentioned (Doc ID: eece9c3a51654b329461dac2ba61ef6f, Lines 817, 2336).\n- **Requests for deferment of price adjustments** regarding project delays (Doc ID: fb64be2a4c3e40ceaf5da4122f166494)."
+      "answer": "The provided documents do not specify a specific payment percentage for a **fourth intermediate coat**.\n\nAccording to **Item 4.2.5** of the **Terms of Payment** (Annexure - XII to Special Conditions of Contract), the general payment structure for **Structural Steel Painting Works** is as follows:\n\n*   **95%** after the completion of touch-up/repair of primer and intermediate coat/coats and final coat.\n*   **05%** on completion of all works in all respects and issuance of completion certificate.\n\nThe document includes a specific note (##) stating that a **further break-up of the payment schedule**, if necessary, shall be recommended or approved by the **Engineer-In-Charge** depending on the **number of intermediate coats**.\n\n**Sources:**\n*   **Document ID:** eece9c3a51654b329461dac2ba61ef6f (Line 59)"
     },
     {
-      "category": "Confidence Calibration",
-      "query": "What is the exact monetary value of the 80% nominal contract value for the WP-14 package?",
-      "expected": "The exact monetary value is not specified in the provided documents",
-      "answer": "The retrieved documents do not provide the exact monetary value of the 80% nominal contract value for the WP-14 package.\n\nThe documents confirm the following regarding the WP-14 package:\n*   **Subject:** A proposal was submitted for the \"Approval for Deferment of price Adjustment for Slippage in Completion - Up to 80% of Nominal Contract Value Without BG Submission for WP-14 package\" (Doc ID: `fb64be2a4c3e40ceaf5da4122f166494`, lines 1-3 and 17-19).\n*   **Scope of Work:** The package involves \"Miscellaneous civil works involving piling, civil, structural and underground piping for EPCM units (GDS, HCU, interconnecting piperack and allied areas) and design supply & construction of warehouse and associated works of Petrochemical and Lube Integration Project\" (Doc ID: `fb64be2a4c3e40ceaf5da4122f166494`, lines 5-11; Doc ID: `0e4fc6c98c7a4cf1a5f88e19836346b3`, lines 4-9).\n*   **Reference ID:** The associated SAP Purchase Order number is **28630065** (Doc ID: `0e4fc6c98c7a4cf1a5f88e19836346b3`, line 1).\n\nWhile the documents establish the 80% threshold for billing and price adjustment deferment, they do not state the base \"nominal contract value\" in any currency, making it impossible to calculate the specific monetary value from the provided content."
-    },
-    {
-      "category": "Negative Query Handling",
-      "query": "What is the interest rate applied to Secured Advances on materials?",
-      "expected": null,
-      "answer": "Secured Advances on materials are paid according to the **General Conditions of Contract** (eece9c3a51654b329461dac2ba61ef6f, 21). \n\nWhile the document specifies a **7.70% per annum** interest rate for **Mobilization Advances** (eece9c3a51654b329461dac2ba61ef6f, 14), it does not explicitly state a specific interest rate for Secured Advances, only that they follow the general conditions. Additionally, no Secured Advance is permitted if a Milestone Payment is already provided for the receipt and acceptance of the same material at the site (eece9c3a51654b329461dac2ba61ef6f, 21-23)."
-    },
-    {
-      "category": "Hallucination Resistance",
-      "query": "What is the payment for the alignment of submarine pipelines?",
-      "expected": "Alignment is not listed as a separate payment milestone for submarine pipelines; instead, 50% covers repairs, welding, radiography, NDT, and installation.",
-      "answer": "The payment terms for the alignment and installation of submarine pipelines (categorized under Laying Work for Free Issue Material) are structured based on the following milestones:\n\n*   **Pre-construction survey:** 5% on completion.\n*   **Mobilization:** 20% on mobilization of the lay-barge and other equipment.\n*   **Logistics:** 10% on receiving, taking over, and transporting coated line pipes to the installation site.\n*   **Installation (including alignment):** 50% on completion of repairs, welding, radiography, NDT, and **installation** (which includes trenching, dredging, and backfilling).\n*   **Testing:** 5% on completion of hydro testing.\n*   **Documentation:** 5% on submission of \"As-Built\" drawings and all other required documents.\n*   **Final Completion:** 5% upon completion of all works in all respects and the issuance of a completion certificate.\n\nProgress payments are subject to statutory deductions, including Indian Income Tax (TDS), as per the terms of the contract.\n\n**Source:**\nDocument ID: eece9c3a51654b329461dac2ba61ef6f, Lines: 2336\u20132337."
-    },
-    {
-      "category": "Semantic Retrieval",
-      "query": "What happens to the payment if the contractor uses free-issue carbon steel pipes and they are successfully laid in position and welded?",
-      "expected": "A 30% payment is released",
-      "answer": "The payment for work involving **free-issue carbon steel pipes** for underground (U/G) piping depends on the measurement unit specified in the contract:\n\n*   **If measurement is in Running Meters (Item 4.1.4.a):**\n    *   **30%** of the payment is released upon **laying in position, welding, radiography etc.**\n    *   Additionally, the contractor would have already been eligible for **20% on fabrication** and **30% on NDT, pre-testing, wrapping, and coating** prior to this stage.\n    *   The remaining balance is paid after flushing/testing/backfilling (15%) and final completion (5%) (Doc ID: eece9c3a51654b329461dac2ba61ef6f, Lines 31-33).\n\n*   **If measurement is in Inch-Dia & Inch-Meter (Item 4.1.5):**\n    *   For **Fabrication (Inch-Dia)**: **65%** is paid on **welding of joints** (Doc ID: eece9c3a51654b329461dac2ba61ef6f, Line 37).\n    *   For **Erection (Inch-Meter)**: **45%** is paid on **trenching, laying in position, field welding, jointing, radiography and ready for hydrotesting** (Doc ID: eece9c3a51654b329461dac2ba61ef6f, Line 39).\n\nNote: If the pipes are **Carbon Steel Cement Lined (Free Issue)**, the payment for \"laying in position, welding, radiography etc.\" is **20%** under the Running Meter measurement category (Doc ID: eece9c3a51654b329461dac2ba61ef6f, Line 34)."
+      "category": "Overall RAG System",
+      "query": "Summarize the breakdown of payments for HDD works.",
+      "expected": "10% Geotechnical Survey/design; 25% string preparation/NDT/pre-testing/coating; 10% pilot hole drilling; 35% reaming/pulling; 10% post-testing/tie-in/backfilling; 5% restoration/NOC; 5% completion certificate",
+      "answer": "The payment breakdown for **HDD (Horizontal Directional Drilling) Works** is structured as follows according to the milestone-based payment terms defined for pipeline laying:\n\n*   **10%**: Carrying out Geotechnical Survey and design approval.\n*   **25%**: String preparation, NDT (Non-Destructive Testing) clearance, pre-testing, and joint coating.\n*   **10%**: Pilot hole drilling.\n*   **35%**: Reaming and pulling of the string.\n*   **10%**: Post-testing, tie-in, and backfilling.\n*   **05%**: Restoration (including bentonite disposal) and obtaining the NOC (No Objection Certificate).\n*   **05%**: Final payment upon completion of all works in all respects and issuance of the completion certificate.\n\n**Source Document ID:** eece9c3a51654b329461dac2ba61ef6f\n**Relevant Line Numbers:** 2336 (Page referencing \"HDD WORKS\")"
     },
     {
       "category": "Citation Quality",
-      "query": "What section covers Dumpsite Management?",
-      "expected": "Section 12.5",
-      "answer": "Dumpsite Management is covered in **Section 12.5** of Document **eece9c3a51654b329461dac2ba61ef6f**.\n\nThe payment terms for Dumpsite Management as outlined in this section are:\n*   **85%** on completion of work on a pro-rata basis as certified in the progress bill.\n*   **10%** on restoration and obtaining a No Objection Certificate (NOC) from the landowner.\n*   **05%** on completion of all works in all respects and the issuance of a completion certificate.\n\nSources:\n*   Document **eece9c3a51654b329461dac2ba61ef6f**: Lines 2442\u20132445."
-    },
-    {
-      "category": "Hallucination Resistance",
-      "query": "What is the specific bank guarantee amount required for the 15% payment of HDD works?",
-      "expected": "There is no 15% payment or bank guarantee mentioned for HDD works.",
-      "answer": "Based on the payment terms for **HDD (Horizontal Directional Drilling) Works** outlined in Document **eece9c3a51654b329461dac2ba61ef6f**, there is no specific bank guarantee amount required for a \"15% payment\" stage.\n\nThe document specifies the following regarding bank guarantees and payments for HDD-related works:\n\n*   **HDD Works Progress Milestones:** The 15% payment amount is not listed as a single specific milestone. The closest payment milestones are:\n    *   **25%** on string preparation, NDT clearance, pre-testing, and Joint coating.\n    *   **10%** on pilot hole drilling.\n    *   **10%** on carrying out Geotechnical Survey and design Approval.\n    *   **10%** on Post testing, Tie in, and backfilling. (Ref: **eece9c3a51654b329461dac2ba61ef6f**, lines 2011-2012).\n\n*   **General Bank Guarantee Requirements for Advances:** \n    *   For a **Mobilization Advance**, a Bank Guarantee for **110%** of the advance value plus GST is required (Ref: **eece9c3a51654b329461dac2ba61ef6f**, line 18).\n    *   For **Optical Fibre Cable (HDD-associated supply)**, a **10%** payment is made against a bank guarantee for an **equivalent amount** (Ref: **eece9c3a51654b329461dac2ba61ef6f**, line 2005).\n    *   For **Cathodic Protection Works** (HDD-associated station works), a **5%** payment is made against a bank guarantee for an **equivalent amount** (Ref: **eece9c3a51654b329461dac2ba61ef6f**, line 2015).\n\nIn summary, for standard HDD progress milestones, payments are released upon completion of technical stages rather than against a bank guarantee. Bank guarantees are primarily cited for initial material supplies or mobilization advances."
-    },
-    {
-      "category": "Multi-hop Retrieval",
-      "query": "How much is paid for the field welding of contractor-supplied heating coils versus free-issue heating coils?",
-      "expected": "10% for contractor-supplied coils and 15% for free-issue coils",
-      "answer": "For the field welding of heating coils (under the \"Heaters\" section), the payment percentages are as follows:\n\n*   **Contractor-supplied heating coils:** **10%** is paid after field welding is completed, which includes radiography and Post Weld Heat Treatment (PWHT).\n*   **Owner-supplied (Free-issue) heating coils:** **15%** is paid after field welding is completed, which also includes radiography and PWHT.\n\n**Sources:**\n*   **Document ID:** eece9c3a51654b329461dac2ba61ef6f\n*   **Line Numbers:** 817 (specifically the table under section **11.2 Coils** on Sheet 36 of 46 / Page 30 of the content provided)."
-    },
-    {
-      "category": "Semantic Retrieval",
-      "query": "What document replaces the GCC completion certificate if a different one is specified?",
-      "expected": "The certificate with the separate nomenclature provided for various clients",
-      "answer": "Based on the provided documents, specifically within the payment terms outlined in the **Annexure to the Special Conditions of Contract (SCC)** (Doc ID: `eece9c3a51654b329461dac2ba61ef6f`), the **Mechanical Completion certificate** acts as a milestone requirement for releasing specific payments (such as a standard 2% release).\n\nHowever, for the final release of retention money (typically 5%), the documents specify that if a different certificate is defined within the **Special Conditions of Contract (SCC)** or the **Terms of Payment**, it will serve as the requirement for final payment. Specifically, the final payment is withheld until the issuance of the **final completion certificate** as per the milestones defined in the payment terms (Doc ID: `eece9c3a51654b329461dac2ba61ef6f`, Lines 27-80, 817-2330).\n\nIf the GCC completion certificate is substituted, it is typically replaced by the **Mechanical Completion certificate** (for specific milestones) or a project-specific **Final Completion Certificate** as specified in the SCC (Doc ID: `eece9c3a51654b329461dac2ba61ef6f`, Lines 27, 817, 2336)."
-    },
-    {
-      "category": "Exact Retrieval",
-      "query": "What is the payment percentage upon the receipt and acceptance of pipes at the site for contractor-supplied carbon steel pipes?",
-      "expected": "50%",
-      "answer": "For contractor-supplied **carbon steel pipes** used in underground (U/G) piping, the payment percentage upon the receipt and acceptance of pipes at the site is **50%**.\n\nThe full payment schedule for this item is as follows:\n*   **50% on receipt and acceptance of pipes at site.**\n*   10% on fabrication.\n*   15% on NDT, Pre-testing, wrapping, and coating.\n*   10% on laying in position, welding, jointing, radiography, etc.\n*   10% after flushing, hydro-testing, and backfilling of trenches.\n*   05% on completion of all works and issuance of the completion certificate.\n\n**Note:** If the pipes are **Cement Lined** and supplied by the contractor, the payment upon receipt and acceptance at the site is **60%**.\n\n**Source Document:** eece9c3a51654b329461dac2ba61ef6f (Lines 34-36)"
-    },
-    {
-      "category": "Multi-hop Retrieval",
-      "query": "What are the two BG numbers submitted for the PO associated with the Petrochemical and Lube Integration Project?",
-      "expected": "0750223BG0000126 and 0750223BG0000066",
-      "answer": "The two Bank Guarantee (BG) numbers submitted for the Purchase Order (**PO: 28630065**) associated with the Petrochemical and Lube Integration Project are:\n\n1.  **0750223BG0000126** (dated 18.04.2023)\n2.  **0750223BG0000066** (dated 15.02.2023)\n\n**Source:** Document ID `0e4fc6c98c7a4cf1a5f88e19836346b3`, lines 1\u201313."
-    },
-    {
-      "category": "Multi-hop Retrieval",
-      "query": "For submarine pipeline laying, what is the payment percentage for the pre-construction survey compared to dumpsite development?",
-      "expected": "5% for the pre-construction survey and 85% after development of the dumpsite",
-      "answer": "For submarine pipeline laying, the payment percentages are as follows:\n\n*   **Pre-construction survey:** 5% of the payment is released upon completion (Doc ID: `eece9c3a51654b329461dac2ba61ef6f`, Line 2338/2340).\n*   **Dumpsite development:** 85% of the payment is released after the development of the dumpsite for receipt of pipes as per specifications (Doc ID: `eece9c3a51654b329461dac2ba61ef6f`, Line 2375). Additionally, 10% is paid upon production of the land lease agreement copy (Line 2374), and the final 5% is paid upon completion of all works and issuance of the completion certificate (Line 2376)."
-    },
-    {
-      "category": "Citation Quality",
-      "query": "Where are the terms for Secured Advance on Materials located?",
-      "expected": "Section 2.0",
-      "answer": "The terms for **Secured Advance on Materials** are located in **Document eece9c3a51654b329461dac2ba61ef6f** under **Section 2.0: SECURED ADVANCE ON MATERIALS** (line 20).\n\nAccording to the document:\n*   **General Terms:** Secured Advance is paid in accordance with the **General Conditions of Contract** (line 22).\n*   **Exceptions:** No Secured Advance is paid for materials if a **Milestone Payment** has already been recommended for the receipt and acceptance of those materials at the site (lines 23\u201325)."
-    },
-    {
-      "category": "Exact Retrieval",
-      "query": "What is the payment percentage upon the field testing of piling?",
-      "expected": "80%",
-      "answer": "Based on the Terms of Payment in the **Annexure to the Special Conditions of Contract (SCC)** (Document ID: `eece9c3a51654b329461dac2ba61ef6f`), the payment percentage for the field testing of piling is as follows:\n\n*   **Field Testing:** **80%** (Line 31).\n\nThe remaining payments for piling testing are structured as:\n*   **15%** on the submission of test reports, including analysis and acceptance (Line 32).\n*   **05%** upon completion of all works in all respects and the issuance of a completion certificate (Lines 33-35).\n\nDocument ID: `eece9c3a51654b329461dac2ba61ef6f`"
-    },
-    {
-      "category": "Hallucination Resistance",
-      "query": "What is the payment for receiving free-issue Burners at the site?",
-      "expected": "Free-issue Burners do not have a payment step for receipt at the site; payment is 95% after erection in position at site.",
-      "answer": "According to the payment terms for **Heaters** (Section 11.0) in the \"Annexure to SCC,\" the payment for receiving and installing Owner-supplied free-issue **Burners** at the site is structured as follows:\n\n*   **95% payment** is released after the Burners are erected in position at the site.\n*   **05% payment** is released upon the completion of all works in all respects and the issuance of the completion certificate.\n\nThere is no specific payment milestone for the \"receipt\" of Burners when they are supplied as free-issue by the Owner; the first payment trigger for these items is their erection.\n\n**Source Documents:**\n*   **Document ID:** eece9c3a51654b329461dac2ba61ef6f\n*   **Line Numbers:** 817 (Table 11.3, \"Burners\")"
-    },
-    {
-      "category": "Citation Quality",
-      "query": "Where is the requirement to furnish the utilization of the PRS deferment amount explicitly stated?",
-      "expected": "Item 12",
-      "answer": "The requirement for the agency to furnish the utilization of the Price Reduction Schedule (PRS) deferment amount is explicitly stated in **Document ID: fb64be2a4c3e40ceaf5da4122f166494** at **Line 12**.\n\nThe document specifies:\n> \"12. The agency shall furnish utilisation of the PRS deferment amount in the prescribed format on fortnightly basis with\" (Line 12).\n\nThis requirement is part of a proposal for the deferment of price adjustments for slippage in completion for the **WP-14 package** (Line 1). Document ID: fb64be2a4c3e40ceaf5da4122f166494."
-    },
-    {
-      "category": "Hallucination Resistance",
-      "query": "What is the 25% payment milestone for NDT of contractor-supplied carbon steel pipes?",
-      "expected": "There is no 25% milestone for this; the NDT milestone for contractor-supplied carbon steel pipes is 15%",
-      "answer": "For contractor-supplied carbon steel pipes under underground (U/G) piping, the payment terms are divided into two categories based on whether the pipes are cement-lined or not. The 25% payment milestone specifically applies to **Cement Lined Carbon Steel Pipes**.\n\nThe breakdown for **Carbon Steel Cement Lined Pipes (Contractor Supplied)** is:\n*   60% on receipt and acceptance of Cement lined pipe at site.\n*   10% on fabrication.\n*   **10% on NDT, Pre-testing, wrapping, coating.**\n*   10% on laying in position, welding, jointing, radiography etc.\n*   05% after flushing, hydro-testing and back filling of trenches.\n*   05% on completion of all works and issuance of completion certificate.\n\nThe **cumulative payment** reached after the NDT/Pre-testing stage for these pipes is **80%** (60% + 10% + 10%). \n\nIf the question refers to the specific **cumulative total** of 25% for \"NDT of contractor-supplied carbon steel pipes,\" there is no single 25% milestone for NDT alone. However, for **standard Carbon Steel Pipes (Contractor Supplied)**, the NDT milestone is **15%** (bringing the cumulative total to 75%). \n\nRelevant Document: **eece9c3a51654b329461dac2ba61ef6f** (Lines 40-41)."
+      "query": "Under which main section are the payment terms for Pipeline Laying (On Shore) listed?",
+      "expected": "Section 12.0",
+      "answer": "The payment terms for **Pipeline Laying (On Shore)** are listed under main section **12.0**, titled **\"Laying of Pipeline and Associated Works (On Shore)\"**.\n\nWithin this section, the specific billing milestones and guidelines are detailed in subsection **12.1** (spanning from line 2156 to approximately 2185). The document notes that these terms are basic guidelines and may be modified based on the work quantum in consultation with the Project Manager.\n\n**Reference:**\n*   **Document ID:** eece9c3a51654b329461dac2ba61ef6f\n*   **Main Section:** 12.0 (Line 2155)\n*   **Subsection:** 12.1 (Line 2156\u20132185)"
     },
     {
       "category": "Negative Query Handling",
       "query": "What specific software must be used for the design of the floating roof tanks?",
       "expected": null,
-      "answer": "Based on the provided documents, the specific software that must be used for the design of the floating roof tanks is not mentioned. \n\nThe documents outline the **payment terms** and **milestones** for floating roof tank design (e.g., 5% payment on design and approval of drawings for both open and covered tanks), but they do not specify the software requirements for that design process.\n\n**Sources:**\n- **Document ID:** eece9c3a51654b329461dac2ba61ef6f \n- **Line Numbers:** 1460-1464, 1469-1470"
+      "answer": "The provided documents do not specify the software that must be used for the design of the floating roof tanks.\n\nThe documents detail the **terms of payment** and milestones for various engineering works, including \"Tankages\" (Section 8.0). Specifically, for floating roof tanks:\n*   **Design milestones** are listed (e.g., 5% payment on design and approval of drawings for floating roofs and seals) at **lines 1121 and 1122** and **lines 1124 to 1126** in **Document eece9c3a51654b329461dac2ba61ef6f**.\n*   **Progressive payments** are linked to fabrication, receipt of material, erection, welding, NDT, and hydro-testing.\n\nHowever, the specific technical requirements or mandated software packages for the design process are not mentioned in the retrieved content.\n\n**Sources:**\n*   **Document ID:** eece9c3a51654b329461dac2ba61ef6f (Lines 1121\u20131130)"
+    },
+    {
+      "category": "Multi-hop Retrieval",
+      "query": "For the WP-14 package mentioned in the PRS deferment, what is the full name of the job being executed?",
+      "expected": "Miscellaneous civil works involving piling, civil, structural and underground piping for EPCM units (GDS, HCU, interconnecting piperack and allied areas) and design supply & construction of warehouse and associated works of Petrochemical and Lube",
+      "answer": "The full name of the job being executed for the **WP-14 package** (as mentioned in the PRS deferment document) is:\n\n**\"Miscellaneous civil works involving piling, civil, structural and underground piping for EPCM units (GDS, HCU, interconnecting pipe rack and allied areas) and design supply & construction of warehouse and associated works of Petrochemical and Lube\"**\n\n**Sources:**\n*   **Document ID:** fb64be2a4c3e40ceaf5da4122f166494, Line 1."
+    },
+    {
+      "category": "Semantic Retrieval",
+      "query": "What code level approval is required for modular furniture drawings to trigger a 10% payment?",
+      "expected": "Code II",
+      "answer": "For modular furniture, a **10%** payment is triggered upon the approval of furniture drawings at least in **Code II** (Section 4.2.9, Sheet 11 of 46).\n\nThe full payment schedule for modular furniture is as follows:\n*   **10%:** On approval of furniture drawings at least in **Code II**.\n*   **60%:** On receipt of material at site.\n*   **25%:** On fixing/installation and acceptance.\n*   **05%:** On completion of all works in all respects and issuance of completion certificate.\n\n**Document ID:** eece9c3a51654b329461dac2ba61ef6f\n**Line Numbers:** 50, 51"
     },
     {
       "category": "Overall RAG System",
       "query": "Summarize the proposal details and requirements for the PRS deferment.",
       "expected": "It proposes the deferment of price adjustment beyond the contractual completion date without the submission of a BG, for billing up to 80% of the nominal contract value of the WP-14 package, provided the PMC ensures sufficient funds and the agency furnishes fortnightly utilization reports",
-      "answer": "The proposal for the **PRS (Price Reduction Schedule) deferment** for the **WP-14 package** (miscellaneous civil works, piling, structural, and underground piping) includes the following details and requirements:\n\n### **Proposal Details**\n*   **Purpose:** To approve the deferment of price adjustments (penalties) for slippage in project completion beyond the contractual completion date (Doc ID: fb64be2a4c3e40ceaf5da4122f166494, Lines 1-3, 14).\n*   **Target Scope:** The deferment is requested for billing up to **80% of the nominal contract value** of the WP-14 package (Doc ID: fb64be2a4c3e40ceaf5da4122f166494, Lines 2-3, 15-16).\n*   **Financial Relief:** The proposal seeks to allow this deferment **without the submission of a Bank Guarantee (BG)** against the price adjustment (Doc ID: fb64be2a4c3e40ceaf5da4122f166494, Lines 2, 15).\n\n### **Requirements and Safeguards**\n*   **Fund Availability:** The Project Management Consultant (PMC) must ensure that sufficient funds are available to cover potential future defaults or the applicability of price reductions later in the project (Doc ID: fb64be2a4c3e40ceaf5da4122f166494, Lines 11-12).\n*   **Reporting:** The executing agency is required to furnish a report on the **utilization of the PRS deferment amount** using a prescribed format (Doc ID: fb64be2a4c3e40ceaf5da4122f166494, Line 13).\n*   **Frequency:** This utilization report must be submitted on a **fortnightly basis** (Doc ID: fb64be2a4c3e40ceaf5da4122f166494, Line 14)."
+      "answer": "The proposal for Price Reduction Schedule (PRS) deferment, specifically for the **WP-14 package** (miscellaneous civil, structural, piling, and piping works), includes the following details and requirements based on document **fb64be2a4c3e40ceaf5da4122f166494**:\n\n### **Proposal Details**\n*   **Purpose:** To approve the deferment of price adjustments (penalties) for slippage in project completion beyond the contractual completion date.\n*   **Scope:** The deferment applies to billing **up to 80% of the nominal contract value** of the WP-14 package.\n*   **Security Waiver:** The proposal seeks to allow this deferment **without requiring the submission of a Bank Guarantee (BG)** against the price adjustment.\n\n### **Requirements and Safeguards**\n*   **Fund Availability:** The Project Management Consultant (PMC) must ensure that sufficient funds remain available to cover potential future defaults or the eventual applicability of price reductions.\n*   **Utilization Reporting:** The executing agency is required to furnish reports on the **utilization of the PRS deferment amount**.\n*   **Reporting Frequency:** These utilization reports must be submitted in the prescribed format on a **fortnightly basis**.\n\n**Source:**\n*   **Document ID:** fb64be2a4c3e40ceaf5da4122f166494 (Lines 1\u201318)"
+    },
+    {
+      "category": "Hallucination Resistance",
+      "query": "How much money is withheld from the mobilization advance for GST?",
+      "expected": "Nothing is withheld for GST; rather, the advance is paid against a BG for 110% of the value of the advance applicable GST",
+      "answer": "The provided documents indicate that for the mobilization advance, a Bank Guarantee (BG) must be provided for **110% of the value of the advance** plus applicable **GST** (Doc ID: `eece9c3a51654b329461dac2ba61ef6f`, Line 13).\n\nHowever, the documents **do not specify a specific monetary amount or percentage** that is \"withheld\" from the advance for GST; they only state that the Bank Guarantee required to secure the advance must cover the GST portion.\n\n**Sources:**\n- **Document ID: eece9c3a51654b329461dac2ba61ef6f**, Line 13: \"Interest bearing Mobilization Advance... shall be paid... against BG for 110% of the value of the advance [and] applicable GST.\""
+    },
+    {
+      "category": "Citation Quality",
+      "query": "What section covers Dumpsite Management?",
+      "expected": "Section 12.5",
+      "answer": "Dumpsite Management is covered under **Section 12.5** of the Annexure to the Special Conditions of Contract (SCC).\n\nThe payment terms for this section are:\n*   **85%** on completion of work on a pro-rata basis as certified in the progress bill.\n*   **10%** on restoration and obtaining a No Objection Certificate (NOC) from the landowner.\n*   **05%** on completion of all works in all respects and the issuance of a completion certificate.\n\n**Sources:**\n*   Document ID: `eece9c3a51654b329461dac2ba61ef6f`\n*   Line Number: 2336"
+    },
+    {
+      "category": "Citation Quality",
+      "query": "Which section number covers the Submarine Pipe Line?",
+      "expected": "Section 12.2",
+      "answer": "In the document **eece9c3a51654b329461dac2ba61ef6f**, the **Submarine Pipe Line** is covered under section number **12.2**.\n\nWhile the section header \"Submarine Pipe Line\" appears at line 2336, the preceding section 12.1 (which ends at line 2332) and the following section 12.3 (line 2336 onward) indicate that the \"Laying Work (Free Issue Material)\" which includes the Submarine Pipeline laying on a pro-rata basis falls under section **12.2** (line 2333).\n\n**Reference:**\n*   **Document ID:** eece9c3a51654b329461dac2ba61ef6f\n*   **Section Number:** 12.2 (Lines 2333\u20132336)"
+    },
+    {
+      "category": "Semantic Retrieval",
+      "query": "Who issues the TDS certificate for withholding tax?",
+      "expected": "The Owner",
+      "answer": "Based on the provided documents, the **Owner** is responsible for issuing the TDS (Tax Deducted at Source) certificate for withholding tax.\n\nAccording to the \"ANNEXURE TO SCC\" regarding payment terms:\n*   \"Withholding Tax at the prevailing rate shall be deducted as per the Indian Income Tax Act. **TDS certificate shall be issued by the Owner.**\"\n\n**Source:**\n*   Document ID: `eece9c3a51654b329461dac2ba61ef6f` (Line 2410)"
+    },
+    {
+      "category": "Confidence Calibration",
+      "query": "What is the exact calendar date of completion for the WP-14 package?",
+      "expected": "The exact completion date is not specified in the provided documents",
+      "answer": "Based on the provided documents, the exact calendar date of completion for the **WP-14 package** is not explicitly mentioned.\n\nThe documents indicate that the project (associated with SAP PO: 28630065) was active in 2023, specifically:\n*   Two Bank Guarantees for the work were dated **February 15, 2023**, and **April 18, 2023** (Doc ID: 0e4fc6c98c7a4cf1a5f88e19836346b3, Lines 1\u201310).\n*   A proposal was submitted for the **deferment of price adjustments** due to slippage beyond the \"contractual completion date,\" but the specific date itself is not stated (Doc ID: fb64be2a4c3e40ceaf5da4122f166494, Line 1).\n\nThe provided content is insufficient to determine the exact calendar date of completion."
+    },
+    {
+      "category": "Hallucination Resistance",
+      "query": "How much is paid upon submission of Code 3 drawings for Spheres?",
+      "expected": "Code 3 drawings are not mentioned; payments are only listed for Code 2 (30%) and Code 1 (15%).",
+      "answer": "For \"Spheres\" (under item 9.0 in the progressive payment schedule), the payment terms for **Design & Engineering Cost** are as follows:\n\n*   **50%** is paid on the submission of drawings and engineering details.\n*   **30%** is paid upon approval under **Code 2**.\n*   **15%** is paid upon approval under **Code 1**.\n\nThere is no entry specifically for \"Code 3.\" Typically, in such engineering contracts, Code 3 indicates \"rejected\" or \"to be revised and resubmitted,\" and therefore no milestone payment is associated with it.\n\nDocument ID: **eece9c3a51654b329461dac2ba61ef6f** (Line 817, Sheet 29 of 46)"
+    },
+    {
+      "category": "Negative Query Handling",
+      "query": "What is the penalty rate for submitting the utilization of the PRS deferment amount on a monthly rather than fortnightly basis?",
+      "expected": null,
+      "answer": "The retrieved documents specify the reporting requirements for the Price Reduction Schedule (PRS) deferment but do not provide a specific penalty rate for submitting the utilization reports on a monthly rather than fortnightly basis.\n\nAccording to document **fb64be2a4c3e40ceaf5da4122f166494**:\n*   The agency is required to furnish the utilization of the PRS deferment amount in the prescribed format on a **fortnightly basis** (Line 12).\n*   The PMC ensures that sufficient funds are available in case of future defaults or price reductions (Line 11).\n\nWhile the document establishes the requirement for fortnightly reporting, it does not detail a penalty or interest rate specifically tied to the frequency of these submissions. Evidence from other documents (such as **eece9c3a51654b329461dac2ba61ef6f**, line 13) mentions an interest rate of **7.70%** specifically for **Mobilization Advances**, but this is not identified as a penalty for the PRS reporting frequency.\n\n**Sources:**\n*   Document ID: fb64be2a4c3e40ceaf5da4122f166494, Lines 11-12.\n*   Document ID: eece9c3a51654b329461dac2ba61ef6f, Line 13."
+    },
+    {
+      "category": "Exact Retrieval",
+      "query": "How often must the agency furnish the utilization of the PRS deferment amount?",
+      "expected": "On a fortnightly basis",
+      "answer": "The agency is required to furnish the utilization of the PRS deferment amount on a **fortnightly basis** in the prescribed format.\n\n**Sources:**\n- **Document ID:** fb64be2a4c3e40ceaf5da4122f166494, Line 12"
+    },
+    {
+      "category": "Multi-hop Retrieval",
+      "query": "If the PMC ensures funds for future defaults, how frequently must the agency report the utilization of the deferred amount?",
+      "expected": "Fortnightly",
+      "answer": "If the Project Management Consultant (PMC) ensures that sufficient funds are available for future defaults, the agency is required to report the utilization of the deferred amount on a **fortnightly basis** (every two weeks).\n\nThe report must be submitted in the prescribed format as part of the conditions for deferring price adjustments for project slippage (fb64be2a4c3e40ceaf5da4122f166494: 12)."
+    },
+    {
+      "category": "Multi-hop Retrieval",
+      "query": "What is the total payment percentage for Contractor-supplied gratings fabricated outside the refinery once they are successfully erected and painted?",
+      "expected": "95% (Calculated as: 50% on receipt at yard + 30% on receipt at site + 15% on erection/painting)",
+      "answer": "For **Contractor-supplied gratings fabricated outside the refinery**, the total payment percentage released once they are successfully erected and painted is **95%** (cumulative).\n\nAccording to the progressive payment terms, the breakdown for this specific item is as follows:\n\n*   **50%**: On receipt and acceptance of material at the contractor's fabrication yard outside project premises (against a Rolling Bank Guarantee).\n*   **30%**: On receipt of finished gratings at the site.\n*   **15%**: \"On **erection, aligning, welding and completion of final painting** or touchup as applicable.\"\n*   **5%**: Remaining balance released upon completion of all works and issuance of the completion certificate.\n\nThe cumulative payment at the point of erection and painting is $50\\% + 30\\% + 15\\% = 95\\%$.\n\n**Document ID:** eece9c3a51654b329461dac2ba61ef6f\n**Line Numbers:** 61-62 (Specifically Table Item 4.2.12)"
+    },
+    {
+      "category": "Overall RAG System",
+      "query": "Outline the payment schedule for the Temporary & Permanent Cathodic Protection works.",
+      "expected": "5% design approval; 5% issuance of sub-order (against BG); 40% receipt at site; 20% progressive installation; 25% testing and commissioning (including post-commissioning survey and mitigation); 5% completion certificate",
+      "answer": "Based on the **Annexure to the Special Conditions of Contract (SCC)** (Document ID: `eece9c3a51654b329461dac2ba61ef6f`), the payment schedule for **Temporary & Permanent Cathodic Protection works** is as follows:\n\nThe payment for the Temporary Cathodic Protection System is made based on the actual measurement of the pipeline protected (in KM). The lump sum price for both Temporary and Permanent systems is payable on a pro-rata basis according to the following milestone break-up:\n\n| Milestone / Stage of Work | Percentage of Payment |\n| :--- | :--- |\n| Approval of design documents | 05% |\n| Issuance of sub-order (against submission of an equivalent bank guarantee valid until material receipt/acceptance plus 3 months) | 05% |\n| Receipt and acceptance of material at site | 40% |\n| Progressive installation of the system | 20% |\n| Testing and commissioning of the CP system* | 25% |\n| Completion of all works in all respects and issuance of completion certificate | 05% |\n\n*\\*Note: For Permanent Cathodic Protection, the payment for testing and commissioning includes post-commissioning surveys (such as DCVG/CAT/CIPL, as applicable) and interference mitigation.*\n\n**Source Document:** `eece9c3a51654b329461dac2ba61ef6f` (Lines 817 - 850, specifically within section 12.1 \"Laying of Pipeline and Associated Works\")"
+    },
+    {
+      "category": "Multi-hop Retrieval",
+      "query": "For the Temporary Cathodic Protection System, what is the payment percentage upon approval of the design document versus the issuance of a sub-order?",
+      "expected": "05% for design document approval and 05% for the issuance of a sub-order",
+      "answer": "For the **Temporary Cathodic Protection System**, the payment percentages are as follows:\n\n*   **Upon approval of the design document:** 10%\n*   **Upon issuance of sub-order:** 5%\n\nThese milestones are part of the progressive payment structure for the Cathodic Protection system under the Pipeline Works section.\n\n(Source: Document ID `eece9c3a51654b329461dac2ba61ef6f`, Lines 1585-1587)"
+    },
+    {
+      "category": "Citation Quality",
+      "query": "Where is the specific payment breakdown for Air pre-heaters located?",
+      "expected": "Section 11.4",
+      "answer": "The specific payment breakdown for **Air pre-heaters** is located in **document eece9c3a51654b329461dac2ba61ef6f**, under the **\"Mechanical Works\"** section of the Annexure to the Special Conditions of Contract (SCC).\n\nSpecifically, it is listed under **Section 11.4** of the payment terms table. The breakdown is divided into two categories based on material supply:\n\n*   **Case I: Owner supplied material as free issue**\n    *   **50%** after erection.\n    *   **45%** after alignment, testing, etc.\n    *   **05%** on completion of all works and issuance of the completion certificate.\n\n*   **Case II: Contractor supplied material**\n    *   **70%** after receipt and acceptance of material at site.\n    *   **15%** after erection.\n    *   **10%** after alignment, testing, etc.\n    *   **05%** on completion of all works and issuance of the completion certificate.\n\n**Reference:**\n*   **Document ID:** eece9c3a51654b329461dac2ba61ef6f\n*   **Line Number:** 817 (specifically within the table entry for S. NO. 11.4)"
     }
   ]
 }

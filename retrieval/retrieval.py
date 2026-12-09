@@ -45,12 +45,25 @@ def get_structure(doc_id: str, base_dir: Optional[str] = None) -> Dict[str, Any]
 	return _remove_content(doc)
 
 
+def _format_content_with_line_numbers(start_line_no: int, content: str) -> str:
+	lines = content.splitlines()
+	if not lines:
+		return f"{start_line_no} |"
+	formatted = []
+	current_line = start_line_no
+	for line in lines:
+		formatted.append(f"{current_line} | {line}")
+		current_line += 1
+	return "\n".join(formatted)
+
+
 def _collect_content_by_line_no(
 	node: Dict[str, Any], targets: Set[int], results: Dict[int, str]
 ) -> None:
 	line_no = node.get("line_no")
 	if isinstance(line_no, int) and line_no in targets:
-		results[line_no] = node.get("content", "")
+		content = node.get("content", "")
+		results[line_no] = _format_content_with_line_numbers(line_no, content)
 	for child in node.get("children", []) or []:
 		_collect_content_by_line_no(child, targets, results)
 

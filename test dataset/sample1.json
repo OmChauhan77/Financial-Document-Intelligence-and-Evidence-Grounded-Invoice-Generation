@@ -1,6 +1,18 @@
 {
   "Exact Retrieval": [
     {
+      "query":" What is the total mobilization advance given?",
+      "answer": "10% of the total contract value"
+    },
+    {
+      "query": "What is the mobilization advance recovery rate?",
+      "answer": "10% of the gross amount certified against each running account bill"
+    },
+    {
+      "query":"Is deferment document(Billing breakup) attached? A deferment document or clause says to no withhold any sum or amount from the invoices. This is ususally a separate document. Answer in 'yes' or 'NO'",
+      "answer":"Yes"
+    },
+    {
       "query": "What is the GST rate for the contract?",
       "answer": "18%"
     },

@@ -28,6 +28,10 @@
     "fb64be2a4c3e40ceaf5da4122f166494": {
       "input_path": "C:\\Users\\om.chauhan\\Documents\\IBM\\Vector-less RAG from scratch\\data\\sample 2\\Sample PO 2.3_ PRS deferment.md",
       "output_path": "C:\\Users\\om.chauhan\\Documents\\IBM\\Vector-less RAG from scratch\\index_workspace_e90aefcc13f84098aa016f1d06b5167d\\Sample_PO_2.3__PRS_deferment.md_fb64be2a4c3e40ceaf5da4122f166494.json"
+    },
+    "a74f6eb463aa4de884bd1179d54a1230": {
+      "input_path": "C:\\Users\\om.chauhan\\Documents\\IBM\\Vector-less RAG from scratch\\data\\sample 3\\Sample PO 3.2_Time_extension.md",
+      "output_path": "C:\\Users\\om.chauhan\\Documents\\IBM\\Vector-less RAG from scratch\\index_workspace_e90aefcc13f84098aa016f1d06b5167d\\Sample_PO_3.2_Time_extension.md_a74f6eb463aa4de884bd1179d54a1230.json"
     }
   }
 }
